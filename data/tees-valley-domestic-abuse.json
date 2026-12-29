@@ -1,0 +1,809 @@
+{
+  "schema": "rcvda-domestic-abuse/1",
+  "generated": "2026-12-29",
+  "area": "Cleveland",
+  "area_definition": "Cleveland Police force area — Hartlepool, Middlesbrough, Redcar & Cleveland and Stockton-on-Tees.",
+  "geographies": [
+    "Cleveland",
+    "North East",
+    "England and Wales"
+  ],
+  "framing_note": "Recorded-crime and MARAC-referral figures measure cases reaching and recorded by the system; they reflect reporting and recording as well as any change in underlying incidence, and the data cannot separate these. CSEW prevalence is a national survey measure only and is not shown at local level. Victim-services provision is a North East regional figure. MARAC data are not classified as official statistics, and MARACs in Norfolk have not submitted data since the year ending March 2023.",
+  "licence": "ONS data, including the MARAC figures for 2017-18 to 2024-25 (ONS source: SafeLives MARAC data), under the Open Government Licence v3.0. MARAC figures for 2025-26: source SafeLives. RCVDA's own licence does not extend to third-party source figures.",
+  "source_registry": {
+    "safelives_marac": {
+      "label": "SafeLives — MARAC national dataset",
+      "url": "https://safelives.org.uk/research-policy/practitioner-datasets/marac-data/"
+    },
+    "ons_prevalence": {
+      "label": "ONS — Domestic abuse prevalence and victim characteristics (Appendix tables)",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/datasets/domesticabuseprevalenceandvictimcharacteristicsappendixtables"
+    },
+    "ons_cjs": {
+      "label": "ONS — Domestic abuse and the criminal justice system (Appendix tables)",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/datasets/domesticabuseandthecriminaljusticesystemappendixtables"
+    },
+    "ons_victim_services": {
+      "label": "ONS — Domestic abuse victim services (Appendix tables)",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/datasets/domesticabusevictimservicesappendixtables"
+    },
+    "ons_compendium_2018": {
+      "label": "ONS — Domestic abuse in England and Wales, year ending March 2018 (Appendix tables)",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/datasets/domesticabuseinenglandandwalesappendixtables"
+    }
+  },
+  "cross_link": {
+    "label": "The economic cost of domestic abuse in Cleveland",
+    "note": "See RCVDA's companion domestic-abuse cost estimate."
+  },
+  "themes": {
+    "marac": {
+      "title": "Multi-agency risk (MARAC)",
+      "source": "safelives_marac",
+      "note": "ONS prints North East 2024-25 as 53; England and Wales 2023-24 as 48 cases per 10,000; SafeLives' unrounded rate is carried instead (52.8, 48.1).",
+      "series": {
+        "Cleveland": [
+          {
+            "year": "2017-18",
+            "cases": 516,
+            "recommended": 930,
+            "per10k": 22.2,
+            "repeat_n": 119,
+            "repeat_pct": 23.1,
+            "children": 602,
+            "source": "ons_compendium_2018"
+          },
+          {
+            "year": "2018-19",
+            "cases": 825,
+            "recommended": 930,
+            "per10k": 35.4,
+            "repeat_n": 228,
+            "repeat_pct": 27.6,
+            "children": 889,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2019-20",
+            "cases": 804,
+            "recommended": 930,
+            "per10k": 34.5,
+            "repeat_n": 225,
+            "repeat_pct": 28.0,
+            "children": 644,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2020-21",
+            "cases": 783,
+            "recommended": 930,
+            "per10k": 33.6,
+            "repeat_n": 218,
+            "repeat_pct": 27.8,
+            "children": 585,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2021-22",
+            "cases": 809,
+            "recommended": 930,
+            "per10k": 34.8,
+            "repeat_n": 245,
+            "repeat_pct": 30.3,
+            "children": 526,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2022-23",
+            "cases": 767,
+            "recommended": 930,
+            "per10k": 33.0,
+            "repeat_n": 252,
+            "repeat_pct": 32.9,
+            "children": 470,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2023-24",
+            "cases": 999,
+            "recommended": 940,
+            "per10k": 42.1,
+            "repeat_n": 330,
+            "repeat_pct": 33.0,
+            "children": 669,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2024-25",
+            "cases": 1159,
+            "recommended": 940,
+            "per10k": 48.9,
+            "repeat_n": 471,
+            "repeat_pct": 40.6,
+            "children": 674,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2025-26",
+            "cases": 1241,
+            "recommended": 940,
+            "per10k": 52.3,
+            "repeat_n": 423,
+            "repeat_pct": 34.1,
+            "children": 715,
+            "source": "safelives_marac"
+          }
+        ],
+        "North East": [
+          {
+            "year": "2017-18",
+            "cases": 4151,
+            "recommended": 4400,
+            "per10k": 37.8,
+            "repeat_n": 1125,
+            "repeat_pct": 27.1,
+            "children": 6522,
+            "source": "ons_compendium_2018"
+          },
+          {
+            "year": "2018-19",
+            "cases": 5045,
+            "recommended": 4400,
+            "per10k": 45.9,
+            "repeat_n": 1444,
+            "repeat_pct": 28.6,
+            "children": 7584,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2019-20",
+            "cases": 5170,
+            "recommended": 4400,
+            "per10k": 47.1,
+            "repeat_n": 1496,
+            "repeat_pct": 28.9,
+            "children": 7548,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2020-21",
+            "cases": 5030,
+            "recommended": 4400,
+            "per10k": 45.8,
+            "repeat_n": 1422,
+            "repeat_pct": 28.3,
+            "children": 6636,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2021-22",
+            "cases": 4505,
+            "recommended": 4400,
+            "per10k": 41.0,
+            "repeat_n": 1219,
+            "repeat_pct": 27.1,
+            "children": 6125,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2022-23",
+            "cases": 4478,
+            "recommended": 4400,
+            "per10k": 40.8,
+            "repeat_n": 1163,
+            "repeat_pct": 26.0,
+            "children": 6171,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2023-24",
+            "cases": 5019,
+            "recommended": 4500,
+            "per10k": 44.6,
+            "repeat_n": 1367,
+            "repeat_pct": 27.2,
+            "children": 7325,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2024-25",
+            "cases": 5943,
+            "recommended": 4500,
+            "per10k": 52.8,
+            "repeat_n": 1607,
+            "repeat_pct": 27.0,
+            "children": 8245,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2025-26",
+            "cases": 5703,
+            "recommended": 4500,
+            "per10k": 50.7,
+            "repeat_n": 1401,
+            "repeat_pct": 24.6,
+            "children": 7751,
+            "source": "safelives_marac"
+          }
+        ],
+        "England and Wales": [
+          {
+            "year": "2017-18",
+            "cases": 88461,
+            "recommended": 93220,
+            "per10k": 37.9,
+            "repeat_n": 24793,
+            "repeat_pct": 28.0,
+            "children": 114427,
+            "source": "ons_compendium_2018"
+          },
+          {
+            "year": "2018-19",
+            "cases": 94035,
+            "recommended": 93230,
+            "per10k": 40.3,
+            "repeat_n": 27935,
+            "repeat_pct": 29.7,
+            "children": 119578,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2019-20",
+            "cases": 99966,
+            "recommended": 92880,
+            "per10k": 43.0,
+            "repeat_n": 31162,
+            "repeat_pct": 31.2,
+            "children": 124942,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2020-21",
+            "cases": 108036,
+            "recommended": 90860,
+            "per10k": 47.6,
+            "repeat_n": 35644,
+            "repeat_pct": 33.0,
+            "children": 133325,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2021-22",
+            "cases": 114067,
+            "recommended": 92790,
+            "per10k": 49.2,
+            "repeat_n": 37744,
+            "repeat_pct": 33.1,
+            "children": 141961,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2022-23",
+            "cases": 111418,
+            "recommended": 90100,
+            "per10k": 49.5,
+            "repeat_n": 36965,
+            "repeat_pct": 33.2,
+            "children": 139306,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2023-24",
+            "cases": 107674,
+            "recommended": 89470,
+            "per10k": 48.1,
+            "repeat_n": 33898,
+            "repeat_pct": 31.5,
+            "children": 134222,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2024-25",
+            "cases": 119250,
+            "recommended": 94930,
+            "per10k": 50.2,
+            "repeat_n": 35101,
+            "repeat_pct": 29.4,
+            "children": 142477,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2025-26",
+            "cases": 121608,
+            "recommended": 96970,
+            "per10k": 50.2,
+            "repeat_n": 33989,
+            "repeat_pct": 28.0,
+            "children": 144399,
+            "source": "safelives_marac"
+          }
+        ]
+      }
+    },
+    "recorded_crime": {
+      "title": "Police-recorded domestic abuse",
+      "source": "ons_prevalence",
+      "note": "Recorded DA-related crimes and incidents by police force area. Recorded crime is not a measure of prevalence.",
+      "series": {
+        "Cleveland": [
+          {
+            "year": "2016",
+            "crimes": 5447,
+            "incidents": 9735
+          },
+          {
+            "year": "2017",
+            "crimes": 6658,
+            "incidents": 8877
+          },
+          {
+            "year": "2018",
+            "crimes": 7294,
+            "incidents": 9035
+          },
+          {
+            "year": "2019",
+            "crimes": 11900,
+            "incidents": 7757
+          },
+          {
+            "year": "2020",
+            "crimes": 11854,
+            "incidents": 6419
+          },
+          {
+            "year": "2021",
+            "crimes": 12621,
+            "incidents": 6584
+          },
+          {
+            "year": "2022",
+            "crimes": 12905,
+            "incidents": 6372
+          },
+          {
+            "year": "2023",
+            "crimes": 13981,
+            "incidents": 6368
+          },
+          {
+            "year": "2024",
+            "crimes": 13943,
+            "incidents": 6275
+          },
+          {
+            "year": "2025",
+            "crimes": 12774,
+            "incidents": 7605
+          },
+          {
+            "year": "2026",
+            "crimes": 13088,
+            "incidents": 7410
+          }
+        ],
+        "North East": [
+          {
+            "year": "2016",
+            "crimes": 20396,
+            "incidents": 45077
+          },
+          {
+            "year": "2017",
+            "crimes": 28824,
+            "incidents": 41687
+          },
+          {
+            "year": "2018",
+            "crimes": 38874,
+            "incidents": 41613
+          },
+          {
+            "year": "2019",
+            "crimes": 51604,
+            "incidents": 40484
+          },
+          {
+            "year": "2020",
+            "crimes": 50513,
+            "incidents": 41764
+          },
+          {
+            "year": "2021",
+            "crimes": 51471,
+            "incidents": 43282
+          },
+          {
+            "year": "2022",
+            "crimes": 50354,
+            "incidents": 32595
+          },
+          {
+            "year": "2023",
+            "crimes": 52394,
+            "incidents": 32735
+          },
+          {
+            "year": "2024",
+            "crimes": 51054,
+            "incidents": 36512
+          },
+          {
+            "year": "2025",
+            "crimes": 44984,
+            "incidents": 38385
+          },
+          {
+            "year": "2026",
+            "crimes": 45504,
+            "incidents": 38371
+          }
+        ],
+        "England and Wales": [
+          {
+            "year": "2016",
+            "crimes": 421185,
+            "incidents": 614242
+          },
+          {
+            "year": "2017",
+            "crimes": 488049,
+            "incidents": 586101
+          },
+          {
+            "year": "2018",
+            "crimes": 599549,
+            "incidents": 534686
+          },
+          {
+            "year": "2019",
+            "crimes": 746219,
+            "incidents": 499322
+          },
+          {
+            "year": "2020",
+            "crimes": 798607,
+            "incidents": 491060
+          },
+          {
+            "year": "2021",
+            "crimes": 845734,
+            "incidents": 508290
+          },
+          {
+            "year": "2022",
+            "crimes": 910980,
+            "incidents": 479810
+          },
+          {
+            "year": "2023",
+            "crimes": 911248,
+            "incidents": 471307
+          },
+          {
+            "year": "2024",
+            "crimes": 851062,
+            "incidents": 488296
+          },
+          {
+            "year": "2025",
+            "crimes": 817254,
+            "incidents": 529906
+          },
+          {
+            "year": "2026",
+            "crimes": 824854,
+            "incidents": 553432
+          }
+        ]
+      }
+    },
+    "criminal_justice": {
+      "title": "Criminal justice response",
+      "source": "ons_cjs",
+      "note": "CPS prosecutions and conviction rate by police force area; arrests for the latest year.",
+      "prosecutions": {
+        "Cleveland": [
+          {
+            "year": "2015",
+            "prosecutions": 1105,
+            "convictions": 851,
+            "conviction_pct": 77.0
+          },
+          {
+            "year": "2016",
+            "prosecutions": 1314,
+            "convictions": 988,
+            "conviction_pct": 75.2
+          },
+          {
+            "year": "2017",
+            "prosecutions": 1240,
+            "convictions": 935,
+            "conviction_pct": 75.4
+          },
+          {
+            "year": "2018",
+            "prosecutions": 1112,
+            "convictions": 834,
+            "conviction_pct": 75.0
+          },
+          {
+            "year": "2019",
+            "prosecutions": 1049,
+            "convictions": 807,
+            "conviction_pct": 76.9
+          },
+          {
+            "year": "2020",
+            "prosecutions": 818,
+            "convictions": 647,
+            "conviction_pct": 79.1
+          },
+          {
+            "year": "2021",
+            "prosecutions": 980,
+            "convictions": 776,
+            "conviction_pct": 79.2
+          },
+          {
+            "year": "2022",
+            "prosecutions": 1070,
+            "convictions": 773,
+            "conviction_pct": 72.2
+          },
+          {
+            "year": "2023",
+            "prosecutions": 1052,
+            "convictions": 800,
+            "conviction_pct": 76.0
+          },
+          {
+            "year": "2024",
+            "prosecutions": 981,
+            "convictions": 747,
+            "conviction_pct": 76.1
+          },
+          {
+            "year": "2025",
+            "prosecutions": 981,
+            "convictions": 769,
+            "conviction_pct": 78.4
+          },
+          {
+            "year": "2026",
+            "prosecutions": 1091,
+            "convictions": 832,
+            "conviction_pct": 76.3
+          }
+        ],
+        "North East": [
+          {
+            "year": "2015",
+            "prosecutions": 5567,
+            "convictions": 3936,
+            "conviction_pct": 70.7
+          },
+          {
+            "year": "2016",
+            "prosecutions": 6153,
+            "convictions": 4510,
+            "conviction_pct": 73.3
+          },
+          {
+            "year": "2017",
+            "prosecutions": 5178,
+            "convictions": 3868,
+            "conviction_pct": 74.7
+          },
+          {
+            "year": "2018",
+            "prosecutions": 4949,
+            "convictions": 3672,
+            "conviction_pct": 74.2
+          },
+          {
+            "year": "2019",
+            "prosecutions": 4897,
+            "convictions": 3629,
+            "conviction_pct": 74.1
+          },
+          {
+            "year": "2020",
+            "prosecutions": 3766,
+            "convictions": 2911,
+            "conviction_pct": 77.3
+          },
+          {
+            "year": "2021",
+            "prosecutions": 3730,
+            "convictions": 2846,
+            "conviction_pct": 76.3
+          },
+          {
+            "year": "2022",
+            "prosecutions": 3791,
+            "convictions": 2745,
+            "conviction_pct": 72.4
+          },
+          {
+            "year": "2023",
+            "prosecutions": 3345,
+            "convictions": 2569,
+            "conviction_pct": 76.8
+          },
+          {
+            "year": "2024",
+            "prosecutions": 3524,
+            "convictions": 2654,
+            "conviction_pct": 75.3
+          },
+          {
+            "year": "2025",
+            "prosecutions": 3698,
+            "convictions": 2825,
+            "conviction_pct": 76.4
+          },
+          {
+            "year": "2026",
+            "prosecutions": 4217,
+            "convictions": 3112,
+            "conviction_pct": 73.8
+          }
+        ],
+        "England and Wales": []
+      },
+      "arrests": {
+        "Cleveland": {
+          "arrests": 5753,
+          "rate_per100": 44.0,
+          "child_prot": 3628,
+          "recorded_crimes": 13088
+        },
+        "North East": {
+          "arrests": 18978,
+          "rate_per100": 41.7,
+          "child_prot": 23565,
+          "recorded_crimes": 45504
+        },
+        "England and Wales": {
+          "arrests": 371276,
+          "rate_per100": 45.9,
+          "child_prot": 336974,
+          "recorded_crimes": 824854
+        }
+      }
+    },
+    "victim_services": {
+      "title": "Victim-services provision (North East)",
+      "source": "ons_victim_services",
+      "note": "Refuge bed spaces by region and the shortfall against the Council of Europe benchmark (one space per 10,000 population). Regional figure — no Cleveland cut published.",
+      "series": {
+        "North East": [
+          {
+            "year": "2010",
+            "bedspaces": 158,
+            "shortfall_pct": 38.8,
+            "benchmark_required": 258
+          },
+          {
+            "year": "2011",
+            "bedspaces": 159,
+            "shortfall_pct": 38.8,
+            "benchmark_required": 260
+          },
+          {
+            "year": "2012",
+            "bedspaces": 159,
+            "shortfall_pct": 38.8,
+            "benchmark_required": 260
+          },
+          {
+            "year": "2013",
+            "bedspaces": 159,
+            "shortfall_pct": 38.8,
+            "benchmark_required": 260
+          },
+          {
+            "year": "2014",
+            "bedspaces": 168,
+            "shortfall_pct": 35.6,
+            "benchmark_required": 261
+          },
+          {
+            "year": "2015",
+            "bedspaces": 168,
+            "shortfall_pct": 35.9,
+            "benchmark_required": 262
+          },
+          {
+            "year": "2016",
+            "bedspaces": 175,
+            "shortfall_pct": 33.2,
+            "benchmark_required": 262
+          },
+          {
+            "year": "2017",
+            "bedspaces": 183,
+            "shortfall_pct": 30.7,
+            "benchmark_required": 264
+          },
+          {
+            "year": "2018",
+            "bedspaces": 198,
+            "shortfall_pct": 25.0,
+            "benchmark_required": 264
+          },
+          {
+            "year": "2019",
+            "bedspaces": 198,
+            "shortfall_pct": 25.6,
+            "benchmark_required": 266
+          },
+          {
+            "year": "2020",
+            "bedspaces": 204,
+            "shortfall_pct": 23.6,
+            "benchmark_required": 267
+          },
+          {
+            "year": "2021",
+            "bedspaces": 223,
+            "shortfall_pct": 16.8,
+            "benchmark_required": 268
+          },
+          {
+            "year": "2022",
+            "bedspaces": 185,
+            "shortfall_pct": 31.0,
+            "benchmark_required": 268
+          },
+          {
+            "year": "2023",
+            "bedspaces": 203,
+            "shortfall_pct": 23.3,
+            "benchmark_required": 265
+          },
+          {
+            "year": "2024",
+            "bedspaces": 209,
+            "shortfall_pct": 22.1,
+            "benchmark_required": 268
+          },
+          {
+            "year": "2025",
+            "bedspaces": 234,
+            "shortfall_pct": 13.7,
+            "benchmark_required": 271
+          }
+        ]
+      }
+    }
+  },
+  "headline_kpis": [
+    {
+      "k": "MARAC cases, 2025-26",
+      "v": "1,241",
+      "n": "132% of the recommended 940",
+      "source": "safelives_marac"
+    },
+    {
+      "k": "Recorded DA crimes, YE Mar 2026",
+      "v": "13,088",
+      "n": "up 140% since 2015-16 (5,447)",
+      "source": "ons_prevalence"
+    },
+    {
+      "k": "CPS prosecutions, YE Mar 2026",
+      "v": "1,091",
+      "n": "76.3% conviction rate — 832 convictions",
+      "source": "ons_cjs"
+    },
+    {
+      "k": "Arrests per 100 DA crimes, 2026",
+      "v": "44.0",
+      "n": "5,753 arrests across 13,088 recorded crimes",
+      "source": "ons_cjs"
+    }
+  ]
+}
