@@ -30,6 +30,18 @@
     "ons_compendium_2018": {
       "label": "ONS — Domestic abuse in England and Wales, year ending March 2018 (Appendix tables)",
       "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/datasets/domesticabuseinenglandandwalesappendixtables"
+    },
+    "womens_aid_routes": {
+      "label": "Women's Aid — Domestic abuse provision: Routes to Support",
+      "url": "https://womensaid.org.uk/domestic-abuse-provision-data-routes-to-support"
+    },
+    "home_office_prc": {
+      "label": "Home Office — Police recorded crime and outcomes open data tables",
+      "url": "https://www.gov.uk/government/statistical-data-sets/police-recorded-crime-and-outcomes-open-data-tables"
+    },
+    "cps_quarterly": {
+      "label": "Crown Prosecution Service — CPS quarterly data summaries",
+      "url": "https://www.cps.gov.uk/publication/cps-quarterly-data-summaries"
     }
   },
   "cross_link": {
