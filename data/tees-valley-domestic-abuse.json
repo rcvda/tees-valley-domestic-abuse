@@ -42,6 +42,10 @@
     "cps_quarterly": {
       "label": "Crown Prosecution Service — CPS quarterly data summaries",
       "url": "https://www.cps.gov.uk/publication/cps-quarterly-data-summaries"
+    },
+    "coe_refuge_benchmark": {
+      "label": "Council of Europe — Explanatory Report to the Istanbul Convention, paragraph 135",
+      "url": "https://rm.coe.int/1680a48903"
     }
   },
   "cross_link": {
