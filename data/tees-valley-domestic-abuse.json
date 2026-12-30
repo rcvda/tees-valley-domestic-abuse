@@ -1,6 +1,6 @@
 {
   "schema": "rcvda-domestic-abuse/1",
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "area": "Cleveland",
   "area_definition": "Cleveland Police force area — Hartlepool, Middlesbrough, Redcar & Cleveland and Stockton-on-Tees.",
   "geographies": [
@@ -8,8 +8,8 @@
     "North East",
     "England and Wales"
   ],
-  "framing_note": "Recorded-crime and MARAC-referral figures measure cases reaching and recorded by the system; they reflect reporting and recording as well as any change in underlying incidence, and the data cannot separate these. CSEW prevalence is a national survey measure only and is not shown at local level. Victim-services provision is a North East regional figure. MARAC data are not classified as official statistics, and MARACs in Norfolk have not submitted data since the year ending March 2023.",
-  "licence": "ONS data, including the MARAC figures for 2017-18 to 2024-25 (ONS source: SafeLives MARAC data), under the Open Government Licence v3.0. MARAC figures for 2025-26: source SafeLives. RCVDA's own licence does not extend to third-party source figures.",
+  "framing_note": "Recorded-crime and MARAC-referral figures measure cases reaching and recorded by the system; they reflect reporting and recording as well as any change in underlying incidence, and the data cannot separate these. CSEW prevalence is a national survey measure only and is not shown at local level. The Women's Aid refuge figures are for the North East and England. The borough figures are councils' own returns to government on accommodation covered by their duty, so the two cannot be added together or compared directly. MARAC data and Women's Aid refuge data are not classified as official statistics, the borough safe accommodation figures are government management information, and MARACs in Norfolk have not submitted data since the year ending March 2023.",
+  "licence": "ONS data, including the MARAC figures for 2017-18 to 2024-25 (ONS source: SafeLives MARAC data) and the refuge figures for 2010 to 2025 (ONS source: Women's Aid Routes to Support), and the Ministry of Housing, Communities and Local Government data, under the Open Government Licence v3.0. MARAC figures for 2025-26: source SafeLives. Refuge figures for 2026 and all figures from the Annual Audits: source Women's Aid, not covered by the ONS licence. Council payments: spending data each council publishes under the Local Government Transparency Code. RCVDA's own licence does not extend to third-party source figures.",
   "source_registry": {
     "safelives_marac": {
       "label": "SafeLives — MARAC national dataset",
@@ -46,6 +46,38 @@
     "coe_refuge_benchmark": {
       "label": "Council of Europe — Explanatory Report to the Istanbul Convention, paragraph 135",
       "url": "https://rm.coe.int/1680a48903"
+    },
+    "mhclg_safe_accommodation": {
+      "label": "Ministry of Housing, Communities and Local Government — Support in domestic abuse safe accommodation",
+      "url": "https://www.gov.uk/government/collections/support-in-domestic-abuse-safe-accommodation"
+    },
+    "womens_aid_audit_2026": {
+      "label": "Women's Aid — The Annual Audit 2026",
+      "url": "https://womensaid.org.uk/the-annual-audit-2026/"
+    },
+    "womens_aid_audit_2025": {
+      "label": "Women's Aid — The Annual Audit 2025",
+      "url": "https://www.womensaid.org.uk/wp-content/uploads/2025/01/Annual-Audit-2025.pdf"
+    },
+    "womens_aid_audit_2023": {
+      "label": "Women's Aid — The Annual Audit 2023",
+      "url": "https://www.womensaid.org.uk/wp-content/uploads/2023/01/The-Domestic-Abuse-Report-2023-The-Annual-Audit-FINAL.pdf"
+    },
+    "spend_hartlepool": {
+      "label": "Hartlepool Borough Council — Council expenditure",
+      "url": "https://www.hartlepool.gov.uk/downloads/download/23/council-expenditure"
+    },
+    "spend_middlesbrough": {
+      "label": "Middlesbrough Council — Open data (spending over £500)",
+      "url": "https://middlesbrough-council-middlesbrough.opendata.arcgis.com"
+    },
+    "spend_redcar_cleveland": {
+      "label": "Redcar & Cleveland Borough Council — Invoices over £500",
+      "url": "https://www.redcar-cleveland.gov.uk/about-the-council/budget-and-accounts/invoices-over-500/financial-year-2026-2027"
+    },
+    "spend_stockton": {
+      "label": "Stockton-on-Tees Borough Council — Payments to suppliers",
+      "url": "https://www.stockton.gov.uk/payments-to-suppliers"
     }
   },
   "cross_link": {
@@ -691,106 +723,655 @@
       }
     },
     "victim_services": {
-      "title": "Victim-services provision (North East)",
+      "title": "Refuge provision (North East and England)",
       "source": "ons_victim_services",
-      "note": "Refuge bed spaces by region and the shortfall against the Council of Europe benchmark (one space per 10,000 population). Regional figure — no Cleveland cut published.",
+      "note": "Refuge bed spaces by region and the shortfall against the Council of Europe benchmark (one space per 10,000 population). A negative shortfall means provision is above the benchmark. 2010 to 2025 as published by ONS; 2026 direct from Women's Aid Routes to Support.",
       "series": {
         "North East": [
           {
             "year": "2010",
             "bedspaces": 158,
             "shortfall_pct": 38.8,
-            "benchmark_required": 258
+            "benchmark_required": 258,
+            "source": "ons_victim_services"
           },
           {
             "year": "2011",
             "bedspaces": 159,
             "shortfall_pct": 38.8,
-            "benchmark_required": 260
+            "benchmark_required": 260,
+            "source": "ons_victim_services"
           },
           {
             "year": "2012",
             "bedspaces": 159,
             "shortfall_pct": 38.8,
-            "benchmark_required": 260
+            "benchmark_required": 260,
+            "source": "ons_victim_services"
           },
           {
             "year": "2013",
             "bedspaces": 159,
             "shortfall_pct": 38.8,
-            "benchmark_required": 260
+            "benchmark_required": 260,
+            "source": "ons_victim_services"
           },
           {
             "year": "2014",
             "bedspaces": 168,
             "shortfall_pct": 35.6,
-            "benchmark_required": 261
+            "benchmark_required": 261,
+            "source": "ons_victim_services"
           },
           {
             "year": "2015",
             "bedspaces": 168,
             "shortfall_pct": 35.9,
-            "benchmark_required": 262
+            "benchmark_required": 262,
+            "source": "ons_victim_services"
           },
           {
             "year": "2016",
             "bedspaces": 175,
             "shortfall_pct": 33.2,
-            "benchmark_required": 262
+            "benchmark_required": 262,
+            "source": "ons_victim_services"
           },
           {
             "year": "2017",
             "bedspaces": 183,
             "shortfall_pct": 30.7,
-            "benchmark_required": 264
+            "benchmark_required": 264,
+            "source": "ons_victim_services"
           },
           {
             "year": "2018",
             "bedspaces": 198,
             "shortfall_pct": 25.0,
-            "benchmark_required": 264
+            "benchmark_required": 264,
+            "source": "ons_victim_services"
           },
           {
             "year": "2019",
             "bedspaces": 198,
             "shortfall_pct": 25.6,
-            "benchmark_required": 266
+            "benchmark_required": 266,
+            "source": "ons_victim_services"
           },
           {
             "year": "2020",
             "bedspaces": 204,
             "shortfall_pct": 23.6,
-            "benchmark_required": 267
+            "benchmark_required": 267,
+            "source": "ons_victim_services"
           },
           {
             "year": "2021",
             "bedspaces": 223,
             "shortfall_pct": 16.8,
-            "benchmark_required": 268
+            "benchmark_required": 268,
+            "source": "ons_victim_services"
           },
           {
             "year": "2022",
             "bedspaces": 185,
             "shortfall_pct": 31.0,
-            "benchmark_required": 268
+            "benchmark_required": 268,
+            "source": "ons_victim_services"
           },
           {
             "year": "2023",
             "bedspaces": 203,
             "shortfall_pct": 23.3,
-            "benchmark_required": 265
+            "benchmark_required": 265,
+            "source": "ons_victim_services"
           },
           {
             "year": "2024",
             "bedspaces": 209,
             "shortfall_pct": 22.1,
-            "benchmark_required": 268
+            "benchmark_required": 268,
+            "source": "ons_victim_services"
           },
           {
             "year": "2025",
             "bedspaces": 234,
             "shortfall_pct": 13.7,
-            "benchmark_required": 271
+            "benchmark_required": 271,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2026",
+            "bedspaces": 317,
+            "shortfall_pct": -14.8,
+            "benchmark_required": 276,
+            "source": "womens_aid_routes"
+          }
+        ],
+        "England": [
+          {
+            "year": "2010",
+            "bedspaces": 3467,
+            "shortfall_pct": 33.6,
+            "benchmark_required": 5220,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2011",
+            "bedspaces": 3498,
+            "shortfall_pct": 33.6,
+            "benchmark_required": 5265,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2012",
+            "bedspaces": 3446,
+            "shortfall_pct": 35.1,
+            "benchmark_required": 5311,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2013",
+            "bedspaces": 3565,
+            "shortfall_pct": 33.4,
+            "benchmark_required": 5349,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2014",
+            "bedspaces": 3587,
+            "shortfall_pct": 33.4,
+            "benchmark_required": 5387,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2015",
+            "bedspaces": 3578,
+            "shortfall_pct": 34.1,
+            "benchmark_required": 5432,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2016",
+            "bedspaces": 3659,
+            "shortfall_pct": 33.2,
+            "benchmark_required": 5479,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2017",
+            "bedspaces": 3820,
+            "shortfall_pct": 30.9,
+            "benchmark_required": 5527,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2018",
+            "bedspaces": 3835,
+            "shortfall_pct": 31.0,
+            "benchmark_required": 5562,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2019",
+            "bedspaces": 3902,
+            "shortfall_pct": 30.3,
+            "benchmark_required": 5597,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2020",
+            "bedspaces": 3923,
+            "shortfall_pct": 30.3,
+            "benchmark_required": 5629,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2021",
+            "bedspaces": 4277,
+            "shortfall_pct": 24.2,
+            "benchmark_required": 5639,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2022",
+            "bedspaces": 4332,
+            "shortfall_pct": 23.2,
+            "benchmark_required": 5639,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2023",
+            "bedspaces": 4385,
+            "shortfall_pct": 22.2,
+            "benchmark_required": 5638,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2024",
+            "bedspaces": 4536,
+            "shortfall_pct": 20.3,
+            "benchmark_required": 5692,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2025",
+            "bedspaces": 4604,
+            "shortfall_pct": 19.9,
+            "benchmark_required": 5750,
+            "source": "ons_victim_services"
+          },
+          {
+            "year": "2026",
+            "bedspaces": 4686,
+            "shortfall_pct": 20.1,
+            "benchmark_required": 5862,
+            "source": "womens_aid_routes"
+          }
+        ]
+      }
+    },
+    "safe_accommodation": {
+      "title": "Safe accommodation by borough",
+      "source": "mhclg_safe_accommodation",
+      "note": "Bedspaces in safe accommodation services commissioned by each council, as returned to MHCLG; 2025-26 is the position at 31 March 2026. A bedspace is a unit for one victim and their children. Population is the mid-2025 estimate in the 2025-26 tables; the benchmark is one space per 10,000 population. Comparators: Cleveland and North East are sums of the council figures; England is the published total, rounded to 10. Populations are those published in each year's tables, rounded to the nearest thousand before 2024-25.",
+      "years": [
+        "2022-23",
+        "2023-24",
+        "2024-25",
+        "2025-26"
+      ],
+      "boroughs": [
+        {
+          "name": "Hartlepool",
+          "gss": "E06000001",
+          "refuge": [
+            6,
+            13,
+            13,
+            7
+          ],
+          "dispersed": [
+            3,
+            3,
+            6,
+            7
+          ],
+          "population": 99656,
+          "benchmark_required": 10.0
+        },
+        {
+          "name": "Middlesbrough",
+          "gss": "E06000002",
+          "refuge": [
+            47,
+            15,
+            15,
+            15
+          ],
+          "dispersed": [
+            15,
+            6,
+            15,
+            16
+          ],
+          "population": 152795,
+          "benchmark_required": 15.3
+        },
+        {
+          "name": "Redcar & Cleveland",
+          "gss": "E06000003",
+          "refuge": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "dispersed": [
+            17,
+            17,
+            22,
+            25
+          ],
+          "population": 139541,
+          "benchmark_required": 14.0
+        },
+        {
+          "name": "Stockton-on-Tees",
+          "gss": "E06000004",
+          "refuge": [
+            7,
+            7,
+            7,
+            7
+          ],
+          "dispersed": [
+            3,
+            3,
+            5,
+            3
+          ],
+          "population": 207158,
+          "benchmark_required": 20.7
+        }
+      ],
+      "comparators": [
+        {
+          "name": "Cleveland",
+          "refuge": [
+            72,
+            47,
+            47,
+            41
+          ],
+          "dispersed": [
+            38,
+            29,
+            48,
+            51
+          ],
+          "population": [
+            580000,
+            588000,
+            600369,
+            599150
+          ]
+        },
+        {
+          "name": "North East",
+          "refuge": [
+            220,
+            156,
+            158,
+            140
+          ],
+          "dispersed": [
+            76,
+            72,
+            122,
+            142
+          ],
+          "population": [
+            2687000,
+            2711000,
+            2760678,
+            2762746
+          ]
+        },
+        {
+          "name": "England",
+          "refuge": [
+            3850,
+            3610,
+            3690,
+            3150
+          ],
+          "dispersed": [
+            1430,
+            1540,
+            2130,
+            2300
+          ],
+          "population": [
+            57282000,
+            57690000,
+            58620101,
+            58834812
+          ]
+        }
+      ],
+      "duty_note": "Places in accommodation covered by councils' duty under Part 4 of the Domestic Abuse Act 2021, as each council reported them to MHCLG. We have asked MHCLG how councils should count places where they fund only the support."
+    },
+    "refuge_commissioning": {
+      "title": "Refuges by council commissioning",
+      "note": "Statutory = commissioned by the council for all bed spaces, through a competitive contract, a grant or both. Partly statutory = commissioned for some bed spaces only. Non-statutory = no council-commissioned funding. Women's Aid determines this from Freedom of Information requests to councils, its annual survey and contact with refuges. The regional split is published for refuge services only, not bed spaces. In the England bed space figures, part-commissioned refuges' spaces are already divided between the other groups. 'Other' includes two services in crown dependencies that Women's Aid counts within its England total.",
+      "north_east_services": [
+        {
+          "year": "2023-24",
+          "statutory": 14,
+          "non_statutory": 4,
+          "partly": 1,
+          "other": 0,
+          "no_data": 0,
+          "total": 19,
+          "source": "womens_aid_audit_2025"
+        },
+        {
+          "year": "2024-25",
+          "statutory": 15,
+          "non_statutory": 3,
+          "partly": 2,
+          "other": 0,
+          "no_data": 0,
+          "total": 20,
+          "source": "womens_aid_audit_2026"
+        }
+      ],
+      "england_bedspaces": [
+        {
+          "year": "2020-21",
+          "statutory": 3321,
+          "non_statutory": 720,
+          "partly": 0,
+          "other": 33,
+          "no_data": 215,
+          "total": 4289,
+          "source": "womens_aid_audit_2023"
+        },
+        {
+          "year": "2021-22",
+          "statutory": 3501,
+          "non_statutory": 522,
+          "partly": 0,
+          "other": 60,
+          "no_data": 261,
+          "total": 4344,
+          "source": "womens_aid_audit_2023"
+        },
+        {
+          "year": "2022-23",
+          "statutory": 3533,
+          "non_statutory": 491,
+          "partly": 0,
+          "other": 60,
+          "no_data": 313,
+          "total": 4397,
+          "source": "womens_aid_audit_2025"
+        },
+        {
+          "year": "2023-24",
+          "statutory": 3947,
+          "non_statutory": 513,
+          "partly": 0,
+          "other": 63,
+          "no_data": 28,
+          "total": 4551,
+          "source": "womens_aid_audit_2025"
+        },
+        {
+          "year": "2024-25",
+          "statutory": 3652,
+          "non_statutory": 570,
+          "partly": 0,
+          "other": 42,
+          "no_data": 355,
+          "total": 4619,
+          "source": "womens_aid_audit_2026"
+        }
+      ]
+    },
+    "vcfse_provision": {
+      "title": "How the VCFSE sector is filling the gap",
+      "note": "Housing associations are counted as part of the VCFSE sector.",
+      "england_benchmark": {
+        "as_at": "1 May 2025",
+        "source": "womens_aid_audit_2026",
+        "benchmark": 5769,
+        "commissioned": 3652,
+        "not_commissioned": 570,
+        "other_or_not_known": 397,
+        "missing": 1150,
+        "shortfall_pct": 19.9,
+        "shortfall_without_non_commissioned_pct": 29.8,
+        "note": "Benchmark is the published total (4,619) plus the published shortfall (1,150). Other or not known is 42 other and 355 with no data."
+      },
+      "council_funding_cover": {
+        "year": "2024-25",
+        "source": "womens_aid_audit_2026",
+        "table": "Table 3.5",
+        "respondents": 75,
+        "note": "Organisations funded by a council for refuge that answered Women's Aid's annual survey. Part is 'more than half' and 'half or less' added together.",
+        "rows": [
+          {
+            "cost": "Support staff",
+            "all": 27,
+            "part": 43,
+            "none": 0,
+            "no_answer": 5
+          },
+          {
+            "cost": "Central costs",
+            "all": 18,
+            "part": 46,
+            "none": 6,
+            "no_answer": 5
+          },
+          {
+            "cost": "Activities",
+            "all": 11,
+            "part": 36,
+            "none": 23,
+            "no_answer": 5
+          }
+        ]
+      },
+      "service_providers": {
+        "as_at": "1 May 2025",
+        "source": "womens_aid_audit_2026",
+        "note": "All domestic abuse services listed on Routes to Support in England. The audit gives a count for councils only.",
+        "rows": [
+          {
+            "type": "Specialist providers",
+            "pct": 66.1
+          },
+          {
+            "type": "Housing associations",
+            "pct": 19.2
+          },
+          {
+            "type": "Other providers",
+            "pct": 11.0
+          },
+          {
+            "type": "Councils",
+            "pct": 3.7,
+            "count": 16
+          }
+        ]
+      },
+      "council_payments": {
+        "year": "2025-26",
+        "sources": [
+          "spend_hartlepool",
+          "spend_middlesbrough",
+          "spend_redcar_cleveland",
+          "spend_stockton"
+        ],
+        "boroughs": [
+          "E06000001",
+          "E06000002",
+          "E06000003",
+          "E06000004"
+        ],
+        "note": "Published payments, net of VAT where the council gives it, by date paid, for everything the organisation supplied. Redcar & Cleveland's published credit notes are taken into account. Halo Project includes Tees Valley Inclusion Project CIC. Not every provider is listed.",
+        "rows": [
+          {
+            "provider": "Harbour",
+            "paid": [
+              408024.68,
+              194569.14,
+              200339.33,
+              646564.35
+            ]
+          },
+          {
+            "provider": "My Sister's Place",
+            "paid": [
+              0,
+              655684.18,
+              0,
+              0
+            ]
+          },
+          {
+            "provider": "Changing Lives",
+            "paid": [
+              0,
+              500963.12,
+              0,
+              0
+            ]
+          },
+          {
+            "provider": "Halo Project",
+            "paid": [
+              0,
+              720.0,
+              9999.0,
+              1200.0
+            ]
+          }
+        ]
+      },
+      "unable_capacity": {
+        "source": "mhclg_safe_accommodation",
+        "years": [
+          "2022-23",
+          "2023-24",
+          "2024-25",
+          "2025-26"
+        ],
+        "note": "Instances in the year when a household could not be supported because of capacity constraints. One household can be counted more than once, and by more than one council, so the boroughs are not added together.",
+        "boroughs": [
+          {
+            "name": "Hartlepool",
+            "gss": "E06000001",
+            "instances": [
+              247,
+              195,
+              171,
+              135
+            ]
+          },
+          {
+            "name": "Middlesbrough",
+            "gss": "E06000002",
+            "instances": [
+              11,
+              19,
+              29,
+              7
+            ]
+          },
+          {
+            "name": "Redcar & Cleveland",
+            "gss": "E06000003",
+            "instances": [
+              268,
+              170,
+              131,
+              143
+            ]
+          },
+          {
+            "name": "Stockton-on-Tees",
+            "gss": "E06000004",
+            "instances": [
+              251,
+              196,
+              179,
+              143
+            ]
           }
         ]
       }

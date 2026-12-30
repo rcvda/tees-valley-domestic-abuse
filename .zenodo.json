@@ -1,6 +1,6 @@
 {
   "title": "tees-valley-domestic-abuse — Cleveland domestic abuse open data",
-  "description": "Open data for RCVDA's Cleveland Domestic Abuse evidence dashboard: MARAC caseload, police-recorded crime, the criminal justice response and victim-services provision for Cleveland, the North East and England & Wales, over time, with the counts behind every rate. Compiled from ONS Domestic abuse appendix tables (including SafeLives MARAC data to 2024-25) and the SafeLives MARAC national dataset (2025-26). Published by Redcar & Cleveland Voluntary Development Agency (RCVDA).",
+  "description": "Open data for RCVDA's Cleveland Domestic Abuse evidence dashboard: MARAC caseload, police-recorded crime, the criminal justice response and victim-services provision for Cleveland, the North East and England & Wales, over time, with the counts behind every rate. Compiled from ONS Domestic abuse appendix tables (including SafeLives MARAC data to 2024-25) the SafeLives MARAC national dataset (2025-26), Women's Aid Routes to Support (2026) and Annual Audits, MHCLG safe accommodation tables and council spending data. Published by Redcar & Cleveland Voluntary Development Agency (RCVDA).",
   "upload_type": "dataset",
   "access_right": "open",
   "license": "other-open",
