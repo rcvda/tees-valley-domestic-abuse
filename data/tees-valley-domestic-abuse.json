@@ -8,8 +8,8 @@
     "North East",
     "England and Wales"
   ],
-  "framing_note": "Recorded-crime and MARAC-referral figures measure cases reaching and recorded by the system; they reflect reporting and recording as well as any change in underlying incidence, and the data cannot separate these. CSEW prevalence is a national survey measure only and is not shown at local level. The Women's Aid refuge figures are for the North East and England. The borough figures are councils' own returns to government on accommodation covered by their duty, so the two cannot be added together or compared directly. MARAC data and Women's Aid refuge data are not classified as official statistics, the borough safe accommodation figures are government management information, and MARACs in Norfolk have not submitted data since the year ending March 2023.",
-  "licence": "ONS data, including the MARAC figures for 2017-18 to 2024-25 (ONS source: SafeLives MARAC data) and the refuge figures for 2010 to 2025 (ONS source: Women's Aid Routes to Support), and the Ministry of Housing, Communities and Local Government data, under the Open Government Licence v3.0. MARAC figures for 2025-26: source SafeLives. Refuge figures for 2026 and all figures from the Annual Audits: source Women's Aid, not covered by the ONS licence. Council payments: spending data each council publishes under the Local Government Transparency Code. RCVDA's own licence does not extend to third-party source figures.",
+  "framing_note": "Recorded-crime and MARAC-referral figures measure cases reaching and recorded by the system; they reflect reporting and recording as well as any change in underlying incidence, and the data cannot separate these. CSEW prevalence is a national survey measure only and is not shown at local level. The Women's Aid refuge figures are for the North East and England. The borough figures are councils' own returns to government on accommodation covered by their duty, so the two cannot be added together or compared directly. MARAC data and Women's Aid refuge data are not classified as official statistics, the borough safe accommodation figures are government management information, and MARACs in Norfolk have not submitted data since the year ending March 2023. The financial gap is RCVDA's estimate, not a published figure: it multiplies refuge places by Women's Aid's 2019 unit cost, raised to 2025-26 prices with HM Treasury's GDP deflators. The unit cost is an England average and leaves out rent. Every place a council commissions is treated as fully funded.",
+  "licence": "ONS data, including the MARAC figures for 2017-18 to 2024-25 (ONS source: SafeLives MARAC data) and the refuge figures for 2010 to 2025 (ONS source: Women's Aid Routes to Support), and the Ministry of Housing, Communities and Local Government data, under the Open Government Licence v3.0. MARAC figures for 2025-26: source SafeLives. Refuge figures for 2026 and all figures from the Annual Audits: source Women's Aid, not covered by the ONS licence. HM Treasury data under the Open Government Licence v3.0. Council payments: spending data each council publishes under the Local Government Transparency Code. RCVDA's own licence does not extend to third-party source figures.",
   "source_registry": {
     "safelives_marac": {
       "label": "SafeLives — MARAC national dataset",
@@ -78,6 +78,14 @@
     "spend_stockton": {
       "label": "Stockton-on-Tees Borough Council — Payments to suppliers",
       "url": "https://www.stockton.gov.uk/payments-to-suppliers"
+    },
+    "womens_aid_unit_cost": {
+      "label": "Women's Aid — Funding Specialist Support for Domestic Abuse Survivors (2019)",
+      "url": "https://womensaid.org.uk/wp-content/uploads/2019/12/Funding-Specialist-Support-Full-Report.pdf"
+    },
+    "hmt_gdp_deflators": {
+      "label": "HM Treasury — GDP deflators, October 2026",
+      "url": "https://www.gov.uk/government/statistics/gdp-deflators-at-market-prices-and-money-gdp-october-2026-budget"
     }
   },
   "cross_link": {
@@ -1372,6 +1380,92 @@
               179,
               143
             ]
+          }
+        ]
+      }
+    },
+    "financial_gap": {
+      "title": "The financial gap",
+      "price_year": "2025-26",
+      "unit_cost": {
+        "value": 39664,
+        "base_value": 31059,
+        "base_price_year": "2019-20",
+        "deflator_base": 78.3047,
+        "deflator_price_year": 100,
+        "covers": "Support staff, activities and central costs of one refuge space for a year. Housing costs are not included.",
+        "sources": [
+          "womens_aid_unit_cost",
+          "hmt_gdp_deflators"
+        ]
+      },
+      "note": "RCVDA estimate: refuge places multiplied by the unit cost. Every place a council commissions is treated as fully funded. Refuge only, because the benchmark is for shelters.",
+      "england": {
+        "as_at": "1 May 2025",
+        "source": "womens_aid_audit_2026",
+        "rows": [
+          {
+            "group": "Not commissioned by councils",
+            "places": 570,
+            "cost": 22608643
+          },
+          {
+            "group": "Other or not known",
+            "places": 397,
+            "cost": 15746721
+          },
+          {
+            "group": "Still missing",
+            "places": 1150,
+            "cost": 45613929
+          }
+        ],
+        "places_gap": 2117,
+        "cost_gap": 83969293
+      },
+      "cleveland": {
+        "as_at": "31 March 2026",
+        "source": "mhclg_safe_accommodation",
+        "places_needed": 59.91,
+        "places_commissioned": 41,
+        "places_gap": 18.91,
+        "cost_gap": 750250,
+        "boroughs": [
+          {
+            "name": "Hartlepool",
+            "gss": "E06000001",
+            "places_needed": 9.97,
+            "places_commissioned": 7,
+            "places_gap": 2.97,
+            "cost_commissioned": 277650,
+            "cost_gap": 117628
+          },
+          {
+            "name": "Middlesbrough",
+            "gss": "E06000002",
+            "places_needed": 15.28,
+            "places_commissioned": 15,
+            "places_gap": 0.28,
+            "cost_commissioned": 594964,
+            "cost_gap": 11086
+          },
+          {
+            "name": "Redcar & Cleveland",
+            "gss": "E06000003",
+            "places_needed": 13.95,
+            "places_commissioned": 12,
+            "places_gap": 1.95,
+            "cost_commissioned": 475971,
+            "cost_gap": 77508
+          },
+          {
+            "name": "Stockton-on-Tees",
+            "gss": "E06000004",
+            "places_needed": 20.72,
+            "places_commissioned": 7,
+            "places_gap": 13.72,
+            "cost_commissioned": 277650,
+            "cost_gap": 544027
           }
         ]
       }
